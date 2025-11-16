@@ -1,0 +1,22 @@
+:root{
+  --blue-50:#f6fbff;
+  --blue-100:#e6f2ff;  /* 主体浅蓝 */
+  --blue-200:#d1e7ff;
+  --blue-300:#b3d4ff;
+  --blue-400:#66b3ff;
+  --blue-500:#3399ff;
+  --blue-600:#000102;  /* 顶部导航背景 */
+  --text:#333;
+  --muted:#6b7280;
+  --card:#ffffff;
+  --border:#e5e7eb;
+  --shadow:0 6px 20px rgba(30,58,138,.08);
+  --radius:12px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color:var(--text);
+  background:linear-gradient(180deg,var(--blue-100),#fff 480px);
+}
